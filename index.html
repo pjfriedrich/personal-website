@@ -119,33 +119,77 @@ img{display:block;max-width:100%;height:auto}
 <ul id="cited"><li><a href="https://www.washingtonpost.com/world/2023/12/10/india-the-disinfo-lab-discredit-critics/"><img alt="The Washington Post" height="22" src="/logos/washington-post.png" width="143"/></a></li><li><a href="https://theintercept.com/2019/09/25/howdy-modi-trump-hindu-nationalism/"><img alt="The Intercept" height="30" src="/logos/intercept.png" width="86"/></a></li><li><a href="https://harpers.org/archive/2024/10/the-hindutva-lobby-hindu-nationalism-america-andrew-cockburn/"><img alt="Harper's" height="27" src="/logos/harpers.png" width="96"/></a></li><li><a href="https://slate.com/news-and-politics/2020/10/kulkarni-texas-house-race-hindu-nationalist-ties.html"><img alt="Slate" height="26" src="/logos/slate.png" width="85"/></a></li><li><a href="https://www.newsweek.com/tulsi-gabbard-trump-modi-india-rss-dni-1991869"><img alt="Newsweek" height="18" src="/logos/newsweek.png" width="116"/></a></li><li><a href="https://www.facebook.com/share/v/1CorX4YVX2/"><img alt="Al Jazeera English" height="35" src="/logos/al-jazeera.png" width="102"/></a></li><li><a href="https://www.dw.com/en/germanys-india-envoy-visits-nazi-inspired-hindu-group/a-49682304"><img alt="Deutsche Welle" height="36" src="/logos/dw.png" width="63"/></a></li><li><a href="https://jewishcurrents.org/the-hindu-nationalists-using-the-pro-israel-playbook"><img alt="Jewish Currents" height="17" src="/logos/jewish-currents.png" width="152"/></a></li><li><a href="https://christianitytoday.com/2023/08/india-christians-biden-ro-kanna-manipur-modi-hindu"><img alt="Christianity Today" height="29" src="/logos/christianity-today.png" width="107"/></a></li><li><a href="https://www.middleeasteye.net/big-story/us-india-khanna-silicon-valley-progressive-pushing-closer-ties"><img alt="Middle East Eye" height="36" src="/logos/middle-east-eye.png" width="65"/></a></li><li><a href="https://www.thehindu.com/news/national/rss-is-a-mass-movement-part-of-indian-mosaic-german-envoy/article28621653.ece"><img alt="The Hindu" height="18" src="/logos/the-hindu.png" width="183"/></a></li><li><a href="https://theprint.in/diplomacy/online-petition-calls-for-german-envoys-resignation-for-visiting-rss-headquarters/265014/"><img alt="ThePrint" height="21" src="/logos/theprint.png" width="112"/></a></li><li><a href="https://www.outlookindia.com/national/pm-modi-leaves-for-first-official-us-visit-human-rights-activists-say-not-welcome--news-296383"><img alt="Outlook" height="18" src="/logos/outlook.png" width="106"/></a></li></ul>
 </div></section>
 <style>
-.lobby .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"head head" "fig what";gap:28px clamp(28px,5vw,72px);align-items:start}
-.lobby .head{grid-area:head}.lobby .figblk{grid-area:fig}.lobby .what{grid-area:what}
-.lobby p{max-width:56ch}
-.lobby ul{list-style:none;padding:0;margin:0 0 28px}
-.lobby li{border-top:1px solid var(--rule);padding-block:10px;font-family:var(--sans);font-weight:500}
-.lobby li:last-child{border-bottom:1px solid var(--rule)}
-.lobby .fig{font:800 clamp(56px,7vw,96px)/.9 var(--sans);letter-spacing:-.04em;margin:0 0 14px}
-@media(max-width:820px){.lobby .wrap{grid-template-columns:1fr;grid-template-areas:"head" "fig" "what"}}
+@font-face{font-family:Archivo;src:url(/fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+.lobby{background:#111;color:#F4F1EB;padding-block:clamp(32px,4.5vw,64px) 0}
+.lobby>.wrap{border-top:0;padding-top:0}
+.lobby .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:0 clamp(24px,4vw,56px);align-items:end}
+.hl-top{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:12px 16px;flex-wrap:wrap;margin-bottom:clamp(20px,3vw,36px)}
+.hl-brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#F4F1EB}
+.hl-brand svg{width:48px;height:48px;flex:none}
+.hl-word{font-family:Archivo,var(--sans);font-stretch:70%;font-weight:850;line-height:.92;font-size:22px;text-transform:uppercase}
+.hl-word b{display:block;font-weight:600;font-size:15px;color:#F47216;font-stretch:85%}
+.hl-soon{font:600 14px/1.2 Archivo,var(--sans);color:#111;background:#F47216;padding:7px 12px;border-radius:999px;white-space:nowrap}
+.lobby .txt{padding-bottom:clamp(32px,4.5vw,64px)}
+.lobby h2{font-family:Archivo,var(--sans);font-stretch:72%;font-weight:800;letter-spacing:0;font-size:clamp(36px,5vw,60px);color:#F4F1EB}
+.lobby .def{color:#D2CEC6;max-width:38em;margin:16px 0 0}
+.lobby .def strong{color:#F4F1EB;font-weight:700}
+.hl-figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(22px,3vw,32px);border-top:1px solid #333}
+.hl-figs div{padding:14px 14px 4px 0}
+.hl-figs div+div{padding-left:14px;border-left:1px solid #333}
+.hl-figs strong{display:block;font-family:Archivo,var(--sans);font-stretch:75%;font-weight:800;font-size:clamp(30px,3.6vw,46px);line-height:1;color:#F47216}
+.hl-figs span{display:block;font:14px/1.35 var(--sans);color:#C9C4BB;margin-top:6px}
+.lobby .src{font:13px/1.45 var(--sans);color:#9E998F;margin:16px 0 0;max-width:62em}
+.hl-go{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.hl-go .btn{border-color:#F4F1EB;color:#F4F1EB}
+.hl-go .btn:hover{background:#F4F1EB;color:#111}
+.hl-go .btn.saf{background:#F47216;border-color:#F47216;color:#111}
+.hl-go .btn.saf:hover{background:none;color:#F7893A;border-color:#F7893A}
+.hl-go .btn:focus-visible{outline:3px solid #F7893A;outline-offset:2px}
+.lobby .pic svg{display:block;width:100%;height:auto;max-height:440px}
+@media(max-width:820px){.lobby .wrap{grid-template-columns:minmax(0,1fr)}.lobby .pic{width:70%;max-width:340px;margin:0 auto -8px}.hl-figs{grid-template-columns:repeat(2,minmax(0,1fr))}.hl-figs div:nth-child(3){padding-left:0;border-left:0}.hl-figs div:nth-child(n+3){border-top:1px solid #333}}
 </style>
 <section class="sec lobby" id="lobby"><div class="wrap">
-<div class="head">
-<p class="lbl" style="margin-bottom:14px">Full tracker launches January 2027</p>
-<h2>The Hindutva Lobby Tracker</h2>
-<p>A free public database of the money that the American network of India's Hindu nationalist movement gives to US politicians. Hindutva is the movement's ideology. The RSS is the organization at its center.</p>
+<div class="hl-top">
+<a class="hl-brand" href="https://hindutvalobby.com" aria-label="Hindutva Lobby Tracker"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><mask id="hl-cols"><rect width="64" height="64" fill="#fff"/><g fill="#000"><rect x="15.5" y="46" width="2" height="8"/><rect x="20.5" y="46" width="2" height="8"/><rect x="25.5" y="46" width="2" height="8"/><rect x="30.5" y="46" width="2" height="8"/><rect x="35.5" y="46" width="2" height="8"/><rect x="40.5" y="46" width="2" height="8"/><rect x="45.5" y="46" width="2" height="8"/></g></mask></defs><g fill="#F4F1EB"><rect x="6" y="55" width="52" height="4"/><rect x="12" y="44" width="40" height="11" mask="url(#hl-cols)"/><rect x="10" y="41.5" width="44" height="3"/><rect x="17" y="35" width="30" height="7"/><path d="M17 35.5a15 15 0 0 1 30 0z"/><rect x="29" y="16" width="6" height="6"/><path d="M27.5 16.5 32 12.5l4.5 4z"/><rect x="31.4" y="1" width="1.2" height="12"/></g><path fill="#F47216" d="M32.6 1.6 46 6.3 37.2 7.4 47.6 12.2 32.6 12.6z"/></svg><span class="hl-word">Hindutva Lobby<b>Tracker</b></span></a>
+<span class="hl-soon">Full tracker launches January 2027</span>
 </div>
-<div class="figblk">
-<p class="fig">$8.9M+</p>
-<p>So far: more than $8.9 million to more than 800 candidates for US Congress since 1999. It came from at least 356 people (network figures with documented ties to the RSS and its affiliates, and members of their households) and from the network's three PACs.</p>
-<p class="meta">Source: Federal Election Commission records through November 23, 2026. Not counted: gifts to parties, super PACs or presidential campaigns.</p>
+<div class="txt">
+<h2>Hindutva has a lobby in Washington</h2>
+<p class="def"><strong>Hindutva</strong>, the Hindu supremacist movement that rules India, is organized in America through a network of groups tied to the RSS (Rashtriya Swayamsevak Sangh), the paramilitary that leads the movement. Founded in 1925, the RSS went on to raise India's prime minister, Narendra Modi. The Hindutva Lobby Tracker follows that network's money to the politicians who take it.</p>
+<div class="hl-figs">
+<div><strong>$8.9M+</strong><span>to candidates for US Congress since 1999</span></div>
+<div><strong>800+</strong><span>candidates who took it</span></div>
+<div><strong>356+</strong><span>network figures and family members who gave</span></div>
+<div><strong>3</strong><span>network PACs: HAPAC, A4H, HiPAC</span></div>
 </div>
-<div class="what">
-<ul>
-<li>A page for every member of Congress, with a card to share</li>
-<li>The PACs that move the money: who pays in, and whom they fund</li>
-<li>The No RSS Money pledge, signed in 2026 by about 90 American politicians who promised to refuse donations linked to the RSS: who kept it, and who still takes the money</li>
-</ul>
-<div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn k" href="https://hindutvalobby.com">Visit hindutvalobby.com</a><a class="btn" href="#support">Get it when it launches</a></div>
+<p class="src">Federal Election Commission records through November 23, 2026. Not counted: gifts to parties, super PACs or presidential campaigns. Every figure is a floor.</p>
+<div class="hl-go"><a class="btn saf" href="https://hindutvalobby.com">Visit hindutvalobby.com</a><a class="btn" href="#support">Get it when it launches</a></div>
+</div>
+<div class="pic" aria-hidden="true">
+<svg viewBox="0 0 400 380">
+<rect x="0" y="344" width="400" height="36" fill="#191919"/>
+<rect x="198.5" y="8" width="3" height="66" fill="#8a857c"/>
+<circle cx="200" cy="8" r="3.2" fill="#b8b2a7"/>
+<path d="M201.5 13 C222 15 242 19 262 27 L225 34 C240 39 256 44 271 51 L201.5 55 Z" fill="#F47216"/>
+<path d="M225 34 C240 39 256 44 271 51 L201.5 55 L201.5 44 C210 42 218 38 225 34Z" fill="#C9580B"/>
+<path d="M186 74a14 11 0 0 1 28 0z" fill="#4a4743"/>
+<rect x="189" y="74" width="22" height="28" fill="#3b3936"/>
+<rect x="194" y="79" width="3" height="18" fill="#1d1c1b"/><rect x="203" y="79" width="3" height="18" fill="#1d1c1b"/>
+<path d="M118 190a82 92 0 0 1 164 0z" fill="#3a3835"/>
+<path d="M200 98a82 92 0 0 1 82 92H200z" fill="#2c2b29"/>
+<g fill="none" stroke="#24231f" stroke-width="2"><path d="M200 99Q160 120 146 190"/><path d="M200 99Q180 130 174 190"/><path d="M200 99V190"/><path d="M200 99Q220 130 226 190"/><path d="M200 99Q240 120 254 190"/></g>
+<path d="M124 168A82 92 0 0 1 196 99" fill="none" stroke="#F47216" stroke-width="2" opacity=".55"/>
+<rect x="110" y="188" width="180" height="10" fill="#4a4743"/>
+<rect x="118" y="198" width="164" height="40" fill="#363431"/>
+<g fill="#1d1c1b"><rect x="130" y="207" width="8" height="22"/><rect x="150" y="207" width="8" height="22"/><rect x="170" y="207" width="8" height="22"/><rect x="190" y="207" width="8" height="22"/><rect x="210" y="207" width="8" height="22"/><rect x="230" y="207" width="8" height="22"/><rect x="250" y="207" width="8" height="22"/><rect x="266" y="207" width="8" height="22"/></g>
+<rect x="80" y="238" width="240" height="14" fill="#4a4743"/>
+<rect x="88" y="252" width="224" height="66" fill="#1f1e1c"/>
+<g fill="#45423e"><rect x="96" y="252" width="10" height="66"/><rect x="114" y="252" width="10" height="66"/><rect x="132" y="252" width="10" height="66"/><rect x="150" y="252" width="10" height="66"/><rect x="168" y="252" width="10" height="66"/><rect x="186" y="252" width="10" height="66"/><rect x="204" y="252" width="10" height="66"/><rect x="222" y="252" width="10" height="66"/><rect x="240" y="252" width="10" height="66"/><rect x="258" y="252" width="10" height="66"/><rect x="276" y="252" width="10" height="66"/><rect x="294" y="252" width="10" height="66"/></g>
+<g fill="#5c5852"><rect x="96" y="252" width="2.5" height="66"/><rect x="114" y="252" width="2.5" height="66"/><rect x="132" y="252" width="2.5" height="66"/><rect x="150" y="252" width="2.5" height="66"/><rect x="168" y="252" width="2.5" height="66"/><rect x="186" y="252" width="2.5" height="66"/></g>
+<rect x="64" y="318" width="272" height="12" fill="#3f3c38"/>
+<rect x="44" y="330" width="312" height="14" fill="#33312e"/>
+<rect x="64" y="318" width="272" height="2" fill="#5c5852"/>
+</svg>
 </div>
 </div></section>
 <style>
